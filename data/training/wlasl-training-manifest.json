@@ -1,0 +1,2262 @@
+[
+  {
+    "gloss": "book",
+    "instanceCount": 40,
+    "instances": [
+      {
+        "split": "train",
+        "source": "aslbrick",
+        "signer_id": 118,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          385,
+          37,
+          885,
+          720
+        ],
+        "url": "http://aslbricks.org/New/ASL-Videos/book.mp4",
+        "video_id": "69241"
+      },
+      {
+        "split": "train",
+        "source": "aslsignbank",
+        "signer_id": 90,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          190,
+          25,
+          489,
+          370
+        ],
+        "url": "https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/BO/BOOK-418.mp4",
+        "video_id": "65225"
+      },
+      {
+        "split": "train",
+        "source": "valencia-asl",
+        "signer_id": 110,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          262,
+          1,
+          652,
+          480
+        ],
+        "url": "https://www.youtube.com/watch?v=0UsjUE-TXns",
+        "video_id": "68011"
+      },
+      {
+        "split": "train",
+        "source": "lillybauer",
+        "signer_id": 113,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 60,
+        "bbox": [
+          123,
+          19,
+          516,
+          358
+        ],
+        "url": "https://www.youtube.com/watch?v=1QOYOZ3g-aY",
+        "video_id": "68208"
+      },
+      {
+        "split": "train",
+        "source": "valencia-asl",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          95,
+          0,
+          1180,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=aGtIHKEdCds",
+        "video_id": "68012"
+      },
+      {
+        "split": "val",
+        "source": "northtexas",
+        "signer_id": 121,
+        "variation_id": 0,
+        "frame_start": 2150,
+        "frame_end": 2249,
+        "bbox": [
+          110,
+          25,
+          274,
+          240
+        ],
+        "url": "https://www.youtube.com/watch?v=hjS0dQDgbjo",
+        "video_id": "70212"
+      },
+      {
+        "split": "train",
+        "source": "northtexas",
+        "signer_id": 121,
+        "variation_id": 0,
+        "frame_start": 3732,
+        "frame_end": 3852,
+        "bbox": [
+          153,
+          38,
+          395,
+          360
+        ],
+        "url": "https://www.youtube.com/watch?v=WGfiiDgrq1I",
+        "video_id": "70266"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 49,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          16,
+          2,
+          235,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_english_grammar.swf",
+        "video_id": "07085"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 49,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          16,
+          4,
+          239,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_geography.swf",
+        "video_id": "07086"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          8,
+          1,
+          253,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_geometry.swf",
+        "video_id": "07087"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 31,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          462,
+          44,
+          949,
+          720
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/SignSchool%20Book.mp4",
+        "video_id": "07069"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          29,
+          4,
+          227,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_history.swf",
+        "video_id": "07088"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          22,
+          0,
+          226,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_law.swf",
+        "video_id": "07089"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          34,
+          2,
+          229,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_literature.swf",
+        "video_id": "07090"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          23,
+          1,
+          226,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_math.swf",
+        "video_id": "07091"
+      },
+      {
+        "split": "test",
+        "source": "aslpro",
+        "signer_id": 49,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          31,
+          4,
+          220,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_medicine.swf",
+        "video_id": "07092"
+      },
+      {
+        "split": "test",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          25,
+          0,
+          220,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_music.swf",
+        "video_id": "07093"
+      },
+      {
+        "split": "train",
+        "source": "startasl",
+        "signer_id": 36,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          234,
+          17,
+          524,
+          414
+        ],
+        "url": "https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/book.mp4",
+        "video_id": "07068"
+      },
+      {
+        "split": "val",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          22,
+          2,
+          231,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_photography.swf",
+        "video_id": "07094"
+      },
+      {
+        "split": "test",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          3,
+          2,
+          260,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_science.swf",
+        "video_id": "07095"
+      },
+      {
+        "split": "val",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          21,
+          2,
+          228,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_spelling.swf",
+        "video_id": "07096"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 49,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          26,
+          3,
+          226,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book.swf",
+        "video_id": "07097"
+      },
+      {
+        "split": "train",
+        "source": "asldeafined",
+        "signer_id": 59,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          131,
+          26,
+          526,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1466684225.687.mp4",
+        "video_id": "07070"
+      },
+      {
+        "split": "val",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          21,
+          3,
+          231,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_trigonometry.swf",
+        "video_id": "07098"
+      },
+      {
+        "split": "val",
+        "source": "aslsearch",
+        "signer_id": 12,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          162,
+          54,
+          528,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/book.mp4",
+        "video_id": "07099"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          70,
+          0,
+          268,
+          240
+        ],
+        "url": "https://www.handspeak.com/word/b/book2.mp4",
+        "video_id": "07071"
+      },
+      {
+        "split": "test",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          75,
+          0,
+          270,
+          240
+        ],
+        "url": "https://www.handspeak.com/word/b/book.mp4",
+        "video_id": "07072"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          64,
+          0,
+          273,
+          240
+        ],
+        "url": "https://www.handspeak.com/word/b/books-pile.mp4",
+        "video_id": "07073"
+      },
+      {
+        "split": "train",
+        "source": "asllex",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          128,
+          20,
+          383,
+          360
+        ],
+        "url": "https://youtu.be/3-GrhsVs830",
+        "video_id": "67424"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          82,
+          11,
+          212,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/14/14326.mp4",
+        "video_id": "07074"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          386,
+          48,
+          942,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=Kwvw-K6GYW8",
+        "video_id": "07075"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          362,
+          43,
+          945,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=XjWSfh50kAU",
+        "video_id": "07076"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 49,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          25,
+          4,
+          223,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_accounting.swf",
+        "video_id": "07077"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          28,
+          4,
+          226,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_algebra.swf",
+        "video_id": "07078"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 49,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          15,
+          2,
+          238,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_anatomy.swf",
+        "video_id": "07079"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          28,
+          2,
+          226,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_art_history.swf",
+        "video_id": "07080"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          23,
+          2,
+          226,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_art.swf",
+        "video_id": "07081"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          30,
+          3,
+          228,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_business.swf",
+        "video_id": "07082"
+      },
+      {
+        "split": "val",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          0,
+          3,
+          260,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_chemistry.swf",
+        "video_id": "07083"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 18,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          29,
+          4,
+          225,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/b/book_coloring.swf",
+        "video_id": "07084"
+      }
+    ]
+  },
+  {
+    "gloss": "drink",
+    "instanceCount": 35,
+    "instances": [
+      {
+        "split": "val",
+        "source": "aslbrick",
+        "signer_id": 115,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          551,
+          68,
+          1350,
+          1080
+        ],
+        "url": "http://aslbricks.org/New/ASL-Videos/drink.mp4",
+        "video_id": "69302"
+      },
+      {
+        "split": "train",
+        "source": "aslsignbank",
+        "signer_id": 94,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          153,
+          11,
+          488,
+          370
+        ],
+        "url": "https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/DR/DRINK-119.mp4",
+        "video_id": "65539"
+      },
+      {
+        "split": "val",
+        "source": "northtexas",
+        "signer_id": 121,
+        "variation_id": 0,
+        "frame_start": 5710,
+        "frame_end": 5831,
+        "bbox": [
+          142,
+          20,
+          501,
+          480
+        ],
+        "url": "https://www.youtube.com/watch?v=F5Wef1_PtLk",
+        "video_id": "70173"
+      },
+      {
+        "split": "val",
+        "source": "lillybauer",
+        "signer_id": 113,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 71,
+        "bbox": [
+          112,
+          13,
+          529,
+          356
+        ],
+        "url": "https://www.youtube.com/watch?v=HZMTQJdBZ9g",
+        "video_id": "68538"
+      },
+      {
+        "split": "val",
+        "source": "valencia-asl",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          110,
+          0,
+          1160,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=KRc_WYI1DgA",
+        "video_id": "68042"
+      },
+      {
+        "split": "train",
+        "source": "lillybauer",
+        "signer_id": 115,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 54,
+        "bbox": [
+          312,
+          19,
+          908,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=Lk2Vws8homw",
+        "video_id": "68660"
+      },
+      {
+        "split": "train",
+        "source": "valencia-asl",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          116,
+          0,
+          1166,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=Nc7rSopCpI8",
+        "video_id": "68041"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          300,
+          63,
+          882,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=537MWOtCl78",
+        "video_id": "17725"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          318,
+          29,
+          951,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=6gU3Ln98sWA",
+        "video_id": "17726"
+      },
+      {
+        "split": "train",
+        "source": "nabboud",
+        "signer_id": 65,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          232,
+          55,
+          838,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=Ddd2ZZNFhVI",
+        "video_id": "17727"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          337,
+          0,
+          994,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=g3rl9_LYqzI",
+        "video_id": "17728"
+      },
+      {
+        "split": "train",
+        "source": "startasl",
+        "signer_id": 36,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          196,
+          15,
+          521,
+          414
+        ],
+        "url": "https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/drink.mp4",
+        "video_id": "17710"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          350,
+          0,
+          999,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=i0opsQ2zB1Q",
+        "video_id": "17729"
+      },
+      {
+        "split": "test",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          334,
+          0,
+          997,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=k6cNmM9WgUs",
+        "video_id": "17730"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          348,
+          43,
+          933,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=LqJM7wcUixQ",
+        "video_id": "17731"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 44,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          0,
+          4,
+          206,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/d/drink.swf",
+        "video_id": "17732"
+      },
+      {
+        "split": "train",
+        "source": "aslsearch",
+        "signer_id": 12,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          186,
+          63,
+          551,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/drink-alcohol.mp4",
+        "video_id": "17733"
+      },
+      {
+        "split": "train",
+        "source": "aslsignbank",
+        "signer_id": 94,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          167,
+          19,
+          480,
+          370
+        ],
+        "url": "https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/DR/DRINK-120.mp4",
+        "video_id": "65540"
+      },
+      {
+        "split": "val",
+        "source": "aslsearch",
+        "signer_id": 12,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          183,
+          55,
+          552,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/drink.mp4",
+        "video_id": "17734"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 52,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          289,
+          9,
+          783,
+          480
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Drink%20(correct)-0UzEF7ru0sQ.mp4",
+        "video_id": "17711"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 6,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          673,
+          90,
+          1571,
+          1072
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Drink-L6hHRIQzWBo.mp4",
+        "video_id": "17712"
+      },
+      {
+        "split": "test",
+        "source": "asldeafined",
+        "signer_id": 21,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          28,
+          0,
+          542,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1467773819.9825.mp4",
+        "video_id": "17713"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 20,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          53,
+          9,
+          579,
+          480
+        ],
+        "url": "https://www.handspeak.com/word/d/drink2.mp4",
+        "video_id": "17714"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          57,
+          0,
+          586,
+          480
+        ],
+        "url": "https://www.handspeak.com/word/d/drink-alcohol.mp4",
+        "video_id": "17715"
+      },
+      {
+        "split": "test",
+        "source": "handspeak",
+        "signer_id": 20,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          113,
+          0,
+          493,
+          360
+        ],
+        "url": "https://www.handspeak.com/word/d/drink-british.mp4",
+        "video_id": "17716"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          112,
+          0,
+          509,
+          360
+        ],
+        "url": "https://www.handspeak.com/word/d/drink.mp4",
+        "video_id": "17717"
+      },
+      {
+        "split": "test",
+        "source": "handspeak",
+        "signer_id": 20,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          84,
+          0,
+          506,
+          360
+        ],
+        "url": "https://www.handspeak.com/word/d/drink-mug.mp4",
+        "video_id": "17718"
+      },
+      {
+        "split": "train",
+        "source": "spreadthesign",
+        "signer_id": 2,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          41,
+          9,
+          257,
+          240
+        ],
+        "url": "https://media.spreadthesign.com/video/mp4/13/153289.mp4",
+        "video_id": "17709"
+      },
+      {
+        "split": "train",
+        "source": "asllex",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          98,
+          13,
+          372,
+          360
+        ],
+        "url": "https://youtu.be/yawcLQIhQiE",
+        "video_id": "67594"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          124,
+          0,
+          542,
+          360
+        ],
+        "url": "https://www.handspeak.com/word/d/drink-plu.mp4",
+        "video_id": "17719"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          49,
+          3,
+          220,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/14/14885.mp4",
+        "video_id": "17720"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 10,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          66,
+          19,
+          209,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/23/23388.mp4",
+        "video_id": "17721"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 10,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          66,
+          19,
+          209,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/23/23388.mp4",
+        "video_id": "17722"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 10,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          65,
+          20,
+          208,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/23/23389.mp4",
+        "video_id": "17723"
+      },
+      {
+        "split": "val",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          68,
+          18,
+          220,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/7/7796.mp4",
+        "video_id": "17724"
+      }
+    ]
+  },
+  {
+    "gloss": "family",
+    "instanceCount": 20,
+    "instances": [
+      {
+        "split": "test",
+        "source": "asl5200",
+        "signer_id": 9,
+        "variation_id": 0,
+        "frame_start": 334,
+        "frame_end": 373,
+        "bbox": [
+          0,
+          0,
+          360,
+          240
+        ],
+        "url": "https://www.youtube.com/watch?v=lWaQxL25Aew",
+        "video_id": "20976"
+      },
+      {
+        "split": "val",
+        "source": "aslbrick",
+        "signer_id": 116,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          334,
+          15,
+          960,
+          720
+        ],
+        "url": "http://aslbricks.org/New/ASL-Videos/family.mp4",
+        "video_id": "69316"
+      },
+      {
+        "split": "train",
+        "source": "lillybauer",
+        "signer_id": 112,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 52,
+        "bbox": [
+          309,
+          17,
+          879,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=x3GJ5mFOpNA",
+        "video_id": "69016"
+      },
+      {
+        "split": "train",
+        "source": "startasl",
+        "signer_id": 36,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          218,
+          18,
+          529,
+          414
+        ],
+        "url": "https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/family.mp4",
+        "video_id": "20980"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 52,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          307,
+          9,
+          790,
+          480
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Family-jPtV6Y2sUO4.mp4",
+        "video_id": "20981"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 6,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          688,
+          43,
+          1555,
+          1080
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Family-JV4BqtKxwOY.mp4",
+        "video_id": "20982"
+      },
+      {
+        "split": "train",
+        "source": "asldeafined",
+        "signer_id": 21,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          60,
+          0,
+          557,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1467858228.7191.mp4",
+        "video_id": "20983"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 20,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          50,
+          0,
+          546,
+          480
+        ],
+        "url": "https://www.handspeak.com/word/f/family-isl.mp4",
+        "video_id": "20984"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 20,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          66,
+          0,
+          561,
+          480
+        ],
+        "url": "https://www.handspeak.com/word/f/family.mp4",
+        "video_id": "20985"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          84,
+          12,
+          218,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/14/14462.mp4",
+        "video_id": "20986"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          79,
+          13,
+          210,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/6/6375.mp4",
+        "video_id": "20987"
+      },
+      {
+        "split": "train",
+        "source": "aslsignbank",
+        "signer_id": 98,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          167,
+          31,
+          467,
+          370
+        ],
+        "url": "https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/FA/FAMILY-1379.mp4",
+        "video_id": "65677"
+      },
+      {
+        "split": "train",
+        "source": "elementalasl",
+        "signer_id": 19,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          63,
+          7,
+          227,
+          180
+        ],
+        "url": "https://elementalaslconcepts.weebly.com/uploads/2/4/4/5/24454483/family.mov",
+        "video_id": "20978"
+      },
+      {
+        "split": "val",
+        "source": "asllex",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          100,
+          23,
+          395,
+          360
+        ],
+        "url": "https://youtu.be/Yuif86dOrEY",
+        "video_id": "67642"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          317,
+          47,
+          961,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=cEuA1gLPbIY",
+        "video_id": "20988"
+      },
+      {
+        "split": "val",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          368,
+          35,
+          977,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=SxrxUgeTt00",
+        "video_id": "20989"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          320,
+          43,
+          1002,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=wtURQzK00eo",
+        "video_id": "20990"
+      },
+      {
+        "split": "test",
+        "source": "aslpro",
+        "signer_id": 44,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          4,
+          5,
+          220,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/f/family.swf",
+        "video_id": "20991"
+      },
+      {
+        "split": "train",
+        "source": "aslsearch",
+        "signer_id": 41,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          217,
+          35,
+          489,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/family.mp4",
+        "video_id": "20992"
+      },
+      {
+        "split": "train",
+        "source": "spreadthesign",
+        "signer_id": 37,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          69,
+          0,
+          259,
+          240
+        ],
+        "url": "https://media.spreadthesign.com/video/mp4/13/455625.mp4",
+        "video_id": "20979"
+      }
+    ]
+  },
+  {
+    "gloss": "school",
+    "instanceCount": 19,
+    "instances": [
+      {
+        "split": "test",
+        "source": "asl5200",
+        "signer_id": 9,
+        "variation_id": 0,
+        "frame_start": 901,
+        "frame_end": 953,
+        "bbox": [
+          0,
+          0,
+          360,
+          240
+        ],
+        "url": "https://www.youtube.com/watch?v=XB3Q6IX6CBo",
+        "video_id": "49577"
+      },
+      {
+        "split": "val",
+        "source": "aslbrick",
+        "signer_id": 118,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          378,
+          37,
+          893,
+          720
+        ],
+        "url": "http://aslbricks.org/New/ASL-Videos/school.mp4",
+        "video_id": "69455"
+      },
+      {
+        "split": "train",
+        "source": "lillybauer",
+        "signer_id": 111,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 54,
+        "bbox": [
+          312,
+          2,
+          897,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=2EAilZspev4",
+        "video_id": "68218"
+      },
+      {
+        "split": "train",
+        "source": "lillybauer",
+        "signer_id": 113,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 64,
+        "bbox": [
+          109,
+          11,
+          541,
+          360
+        ],
+        "url": "https://www.youtube.com/watch?v=g-w38Q0QrWE",
+        "video_id": "68510"
+      },
+      {
+        "split": "train",
+        "source": "northtexas",
+        "signer_id": 121,
+        "variation_id": 0,
+        "frame_start": 1068,
+        "frame_end": 1179,
+        "bbox": [
+          102,
+          24,
+          276,
+          240
+        ],
+        "url": "https://www.youtube.com/watch?v=hjS0dQDgbjo",
+        "video_id": "70207"
+      },
+      {
+        "split": "test",
+        "source": "valencia-asl",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          265,
+          0,
+          1052,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=ig7SKr3tvWc",
+        "video_id": "68145"
+      },
+      {
+        "split": "train",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          126,
+          0,
+          522,
+          480
+        ],
+        "url": "https://www.handspeak.com/word/s/school.mp4",
+        "video_id": "49601"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          77,
+          12,
+          221,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/6/6564.mp4",
+        "video_id": "49602"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          316,
+          38,
+          950,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=vuE3RN10AGA",
+        "video_id": "49603"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 87,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          25,
+          6,
+          223,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/s/school.swf",
+        "video_id": "49604"
+      },
+      {
+        "split": "train",
+        "source": "spreadthesign",
+        "signer_id": 63,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          52,
+          0,
+          262,
+          240
+        ],
+        "url": "https://media.spreadthesign.com/video/mp4/13/50778.mp4",
+        "video_id": "49595"
+      },
+      {
+        "split": "val",
+        "source": "asllex",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          101,
+          13,
+          383,
+          360
+        ],
+        "url": "https://youtu.be/A_rNr7i1uAs",
+        "video_id": "67170"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 72,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          3,
+          6,
+          223,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/s/school_walking_to.swf",
+        "video_id": "49605"
+      },
+      {
+        "split": "val",
+        "source": "aslsearch",
+        "signer_id": 41,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          232,
+          33,
+          483,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/school.mp4",
+        "video_id": "49606"
+      },
+      {
+        "split": "train",
+        "source": "startasl",
+        "signer_id": 36,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          216,
+          17,
+          526,
+          414
+        ],
+        "url": "https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/school.mp4",
+        "video_id": "49596"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 32,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          663,
+          66,
+          1647,
+          1080
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Academic%2C%20School-ZsoedvSYMpA.mp4",
+        "video_id": "49597"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 46,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          221,
+          9,
+          785,
+          720
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/SignSchool%20School.mp4",
+        "video_id": "49598"
+      },
+      {
+        "split": "train",
+        "source": "asldeafined",
+        "signer_id": 13,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          114,
+          0,
+          526,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1468763371.5844.mp4",
+        "video_id": "49599"
+      },
+      {
+        "split": "train",
+        "source": "asldeafined",
+        "signer_id": 15,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          125,
+          30,
+          517,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1522768179.9250.mp4",
+        "video_id": "49600"
+      }
+    ]
+  },
+  {
+    "gloss": "hello",
+    "instanceCount": 13,
+    "instances": [
+      {
+        "split": "val",
+        "source": "asl5200",
+        "signer_id": 9,
+        "variation_id": 0,
+        "frame_start": 1297,
+        "frame_end": 1343,
+        "bbox": [
+          0,
+          0,
+          360,
+          240
+        ],
+        "url": "https://www.youtube.com/watch?v=SiBub8VD5wo",
+        "video_id": "27171"
+      },
+      {
+        "split": "train",
+        "source": "northtexas",
+        "signer_id": 121,
+        "variation_id": 0,
+        "frame_start": 4842,
+        "frame_end": 4923,
+        "bbox": [
+          127,
+          40,
+          405,
+          360
+        ],
+        "url": "https://www.youtube.com/watch?v=25ymRY7hbjs",
+        "video_id": "70017"
+      },
+      {
+        "split": "train",
+        "source": "lillybauer",
+        "signer_id": 112,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": 36,
+        "bbox": [
+          302,
+          15,
+          915,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=3qKcPONtNXQ",
+        "video_id": "68236"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 64,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          131,
+          36,
+          511,
+          345
+        ],
+        "url": "https://www.youtube.com/watch?v=DYjjcoTkNa0",
+        "video_id": "27180"
+      },
+      {
+        "split": "train",
+        "source": "asllex",
+        "signer_id": 109,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          75,
+          18,
+          371,
+          360
+        ],
+        "url": "https://youtu.be/oRsVMK7sxMQ",
+        "video_id": "67755"
+      },
+      {
+        "split": "train",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          207,
+          1,
+          930,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=FVjpLa8GqeM",
+        "video_id": "27181"
+      },
+      {
+        "split": "train",
+        "source": "nabboud",
+        "signer_id": 51,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          276,
+          66,
+          899,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=WbkSmhKTltU",
+        "video_id": "27182"
+      },
+      {
+        "split": "train",
+        "source": "aslpro",
+        "signer_id": 16,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          22,
+          7,
+          220,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/h/hello.swf",
+        "video_id": "27183"
+      },
+      {
+        "split": "train",
+        "source": "aslsearch",
+        "signer_id": 41,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          182,
+          41,
+          483,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/greet.mp4",
+        "video_id": "27184"
+      },
+      {
+        "split": "test",
+        "source": "signschool",
+        "signer_id": 46,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          467,
+          0,
+          1583,
+          1080
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/db_uploads/SignSchool%20Hello-6kvCOzxP9_A.mp4",
+        "video_id": "27172"
+      },
+      {
+        "split": "train",
+        "source": "asldeafined",
+        "signer_id": 21,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          34,
+          11,
+          536,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1468580623.2588.mp4",
+        "video_id": "27173"
+      },
+      {
+        "split": "test",
+        "source": "handspeak",
+        "signer_id": 14,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          30,
+          0,
+          277,
+          240
+        ],
+        "url": "https://www.handspeak.com/word/h/hello.mp4",
+        "video_id": "27175"
+      },
+      {
+        "split": "val",
+        "source": "signingsavvy",
+        "signer_id": 11,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          38,
+          0,
+          217,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/6/6353.mp4",
+        "video_id": "27177"
+      }
+    ]
+  },
+  {
+    "gloss": "love",
+    "instanceCount": 12,
+    "instances": [
+      {
+        "split": "train",
+        "source": "asl5200",
+        "signer_id": 9,
+        "variation_id": 0,
+        "frame_start": 2604,
+        "frame_end": 2643,
+        "bbox": [
+          0,
+          0,
+          360,
+          240
+        ],
+        "url": "https://www.youtube.com/watch?v=EhkIoTNxwGE",
+        "video_id": "34118"
+      },
+      {
+        "split": "train",
+        "source": "signschool",
+        "signer_id": 6,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          500,
+          51,
+          1017,
+          720
+        ],
+        "url": "https://signstock.blob.core.windows.net/signschool/videos/SignSchool%20Love.mp4",
+        "video_id": "34123"
+      },
+      {
+        "split": "train",
+        "source": "asldeafined",
+        "signer_id": 13,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          149,
+          0,
+          550,
+          480
+        ],
+        "url": "https://media.asldeafined.com/vocabulary/1468712876.4162.mp4",
+        "video_id": "34124"
+      },
+      {
+        "split": "val",
+        "source": "handspeak",
+        "signer_id": 20,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          134,
+          0,
+          524,
+          480
+        ],
+        "url": "https://www.handspeak.com/word/l/love.mp4",
+        "video_id": "34125"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 10,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          94,
+          24,
+          209,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/22/22883.mp4",
+        "video_id": "34127"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 10,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          94,
+          20,
+          196,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/23/23180.mp4",
+        "video_id": "34128"
+      },
+      {
+        "split": "train",
+        "source": "signingsavvy",
+        "signer_id": 10,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          94,
+          23,
+          199,
+          192
+        ],
+        "url": "https://www.signingsavvy.com/signs/mp4/23/23181.mp4",
+        "video_id": "34129"
+      },
+      {
+        "split": "train",
+        "source": "startasl",
+        "signer_id": 38,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          359,
+          52,
+          886,
+          720
+        ],
+        "url": "https://s3-us-west-1.amazonaws.com/files.startasl.com/asldictionary/love.mp4",
+        "video_id": "34121"
+      },
+      {
+        "split": "val",
+        "source": "nabboud",
+        "signer_id": 69,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          402,
+          51,
+          843,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=6EjZy8yST58",
+        "video_id": "34133"
+      },
+      {
+        "split": "test",
+        "source": "aslu",
+        "signer_id": 5,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          274,
+          11,
+          957,
+          720
+        ],
+        "url": "https://www.youtube.com/watch?v=DAZB0eVf5t0",
+        "video_id": "34134"
+      },
+      {
+        "split": "test",
+        "source": "aslpro",
+        "signer_id": 24,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          27,
+          16,
+          227,
+          240
+        ],
+        "url": "http://www.aslpro.com/main/l/love.swf",
+        "video_id": "34136"
+      },
+      {
+        "split": "train",
+        "source": "aslsearch",
+        "signer_id": 12,
+        "variation_id": 0,
+        "frame_start": 1,
+        "frame_end": -1,
+        "bbox": [
+          169,
+          49,
+          563,
+          400
+        ],
+        "url": "http://www.aslsearch.com/signs/videos/love.mp4",
+        "video_id": "34137"
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "entries": 2000,
+  "totalInstances": 21083,
+  "glossExamples": [
+    "book",
+    "drink",
+    "computer",
+    "before",
+    "chair",
+    "go"
+  ],
+  "schema": {
+    "entryFields": [
+      "gloss",
+      "instances"
+    ],
+    "instanceFields": [
+      "bbox",
+      "fps",
+      "frame_end",
+      "frame_start",
+      "instance_id",
+      "signer_id",
+      "source",
+      "split",
+      "url",
+      "variation_id",
+      "video_id"
+    ]
+  },
+  "splitCounts": {
+    "train": 14289,
+    "val": 3916,
+    "test": 2878
+  },
+  "topSources": [
+    [
+      "signingsavvy",
+      2668
+    ],
+    [
+      "handspeak",
+      2211
+    ],
+    [
+      "signschool",
+      1968
+    ],
+    [
+      "aslsearch",
+      1875
+    ],
+    [
+      "asldeafined",
+      1833
+    ],
+    [
+      "aslu",
+      1827
+    ]
+  ],
+  "notes": [
+    "The downloaded Kaggle file is WLASL metadata rather than raw landmarks or bundled training images.",
+    "Each gloss maps to multiple video instances with bounding boxes, timing offsets, signer IDs, source URLs, and split labels.",
+    "This MVP uses the JSON for inspection and product honesty, while the live demo uses browser-side hand landmark extraction and a swappable classifier interface."
+  ]
+}
